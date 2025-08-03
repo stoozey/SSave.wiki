@@ -1,1 +1,1 @@
-Welcome to the SSave wiki! Goodbye!
+SSave documentation is available at: https://stoozey.github.io/SSave-Docs/
